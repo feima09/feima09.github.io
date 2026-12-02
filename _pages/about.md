@@ -73,15 +73,15 @@ redirect_from:
 
 # Recent News
 
-- [2026/11] One paper is accepted by CAAI Transactions on Intelligence Technology.
+- [2026/12] Two papers are accepted by AAAI.
 
 - [2026/11] One paper is accepted by MIR.
 
 - [2026/10] One paper is accepted by TMM.
 
-- [2026/10] One paper is accepted by IF.
-
 - [2026/09] We release [<strong>HUG-VIS</strong>](https://huggingface.co/datasets/GML-MMGroup/HUG-VIS), a unified benchmark for Human-centered Understanding and Generation in VISual intelligence.
+
+- [2026/09] One paper is accepted by NeurIPS.
 
 - [2026/08] Our [<strong>AdCraft</strong>](https://github.com/GML-MMGroup/AdCraft) project is released to generate ad films from one sentence.
 
@@ -183,6 +183,10 @@ redirect_from:
 
 
 ### **<span style="font-size: 1.2em; color: #2E86C1;">Conference Papers</span>** 
+
+- [38] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. AAAI 2027. 
+
+- [37] D Li, <strong>F Ma</strong>, H Murase, D Deguchi. <strong>SAOT: Rethinking Multimodal Recommendation with Semantic-Anchored Fusion and Optimal Transport</strong>. AAAI 2027. 
 
 - [36] X Mo, S Guo, Y Nie, <strong>F Ma</strong>, X Xu, C Long. <strong>A Training-Free Video Moment Retrieval Framework via Selection from Multiple Visual Prompts</strong>. NeurIPS 2026. 
 
