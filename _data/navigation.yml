@@ -1,0 +1,34 @@
+# main links links
+main:
+  - title: "Home"
+    url: "/#about-me"
+
+  - title: "Research Interests"
+    url: "/#-interests"
+
+  - title: "Recent News"
+    url: "/#-news"
+
+  - title: "Publications"
+    url: "/#-pub"
+
+  - title: "Open-Source Projects"
+    url: "/#-osp"
+
+  - title: "Grants"
+    url: "/#-grant"
+
+  - title: "Honors & Awards"
+    url: "/#-hy"
+
+  - title: "Memberships"
+    url: "/#-membership"
+
+  - title: "Invited Talks"
+    url: "/#-ryjx"
+
+  - title: "Services"
+    url: "/#-ser"
+
+  - title: "Teaching"
+    url: "/#-teaching"
