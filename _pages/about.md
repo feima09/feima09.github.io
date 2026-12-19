@@ -73,6 +73,8 @@ redirect_from:
 
 # Recent News
 
+- [2026/12] Invited to moderate the panel session [<strong>"Astra之后，空间智能的独特性押在哪？"</strong>](https://mp.weixin.qq.com/s/IJycBUOhlxBJJYzFJmFKXw) hosted by 雷锋网 (Leiphone).
+
 - [2026/12] Six papers are accepted by ICLR.
 
 - [2026/12] One paper is accepted by Computer Graphics Forum (CGF).
@@ -80,6 +82,8 @@ redirect_from:
 - [2026/12] [<strong>Reflect-R1</strong>](https://link.springer.com/content/pdf/10.1007/978-3-032-37464-6_25.pdf) project wins 第十六届粤港澳图象图形学术会议优秀论文二等奖（Top 20%）.
 
 - [2026/12] Invited to moderate the roundtable discussion [<strong>"多模态大模型时代，AI如何真正读懂人类情感？"</strong>](https://mp.weixin.qq.com/s/Irlv4UFxNKEEayxSCfZR9A) hosted by AI科技评论 (AI Tech Review).
+
+- [2026/12] Invited to serve as the Local Chair of [AIGC 2026](https://www.icaigc.org/index.html).
 
 - [2026/11] Two papers are accepted by AAAI.
 
@@ -365,7 +369,7 @@ redirect_from:
 
 - **Organizer:**
 
-&emsp;&emsp;ICME 2027 Special Session Organizer （[Human‐Centered Multimedia and Knowledge‐Guided Learning for Perception, Intent Reasoning, and Interaction]）
+&emsp;&emsp;ICME 2027 Special Session Organizer（Human‐Centered Multimedia and Knowledge‐Guided Learning for Perception, Intent Reasoning, and Interaction）
 
 &emsp;&emsp;ACM MM 2026 Workshop Organizer （[NeuroMM 2026](https://2026.neuromm.org/)）
 
@@ -388,6 +392,7 @@ redirect_from:
 
 
 - **Session Chair:**
+
 &emsp;&emsp;ACM MM 2026 Oral Session Chair (Embodied and Immersive Multimedia III)
 
 &emsp;&emsp;ACM MM 2026 Oral Session Chiar (Multimedia Language III)
