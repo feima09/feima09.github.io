@@ -364,11 +364,15 @@ redirect_from:
 
 - **Organizer:**
 
+&emsp;&emsp;ICME 2027 Special Session Organizer （[Human‐Centered Multimedia and Knowledge‐Guided Learning for Perception, Intent Reasoning, and Interaction]）
+
 &emsp;&emsp;ACM MM 2026 Workshop Organizer （[NeuroMM 2026](https://2026.neuromm.org/)）
 
 &emsp;&emsp;ACM MM 2026 Grand Challenge Organizer（[NeuroMM 2026](https://2026.neuromm.org/)）
 
 &emsp;&emsp;ACM MM 2026 Grand Challenge Organizer（[MER 2026](https://zeroqiaoba.github.io/MER-Challenge/)）
+
+
 
 &emsp;&emsp;VALSE 2026 特色角主理人（不止Paper，"攒局"指南）
 
