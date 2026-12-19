@@ -202,17 +202,17 @@ redirect_from:
 
 ### **<span style="font-size: 1.2em; color: #2E86C1;">Conference Papers</span>** 
 
-- [43] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
+- [44] D Li, Z Cheng, Z Deng, H Xu, Y Bin, <strong>F Ma</strong>. <strong>RPSD: Retrieval-Privileged On-Policy Self-Distillation with Optimal Transport</strong>. ICLR 2027. 
 
-- [42] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
+- [43] J Huang, Z Cheng, C Pun, G Huang, H Xu, Y Nie, <strong>F Ma</strong>. <strong>AV-RIFT: Task-Agnostic Transferable Adversarial Attacks on Audio-Visual Models</strong>. ICLR 2027. 
 
-- [41] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
+- [42] Z Cheng, S Chen, B Yang, Y Guan, J Chen, H Xu, Z Lian, X Peng, <strong>F Ma</strong>, L Cui. <strong>OmniOPSD: Rationale-Privileged On-Policy Self-Distillation for Affective Computing</strong>. ICLR 2027. 
 
-- [40] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
+- [41] <strong>F Ma</strong>, N An, L Ma, Y Ju, W Wang. <strong>BiCo: Bilevel Collaborative Learning for Low-Light Vision</strong>. ICLR 2027. 
 
-- [39] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
+- [40] H Liu, J Liu, Y Ding, L Peng, X Jiang, <strong>F Ma</strong>, X Xu, Y Bin. <strong>GeoState: Learning View-Decoupled Geometry States for 3D World Modeling</strong>. ICLR 2027. 
 
-- [39] <strong>F Ma</strong>, Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
+- [39] X Liu, H Zheng, P Mai, X Qiao, T Shan, <strong>F Ma</strong>, L Liu, W Ren. <strong>EviCon: How Evidence Quality Shapes Beneficial and Harmful Conformity in LLM-Based Multi-Agent Systems</strong>. ICLR 2027. 
 
 - [38] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. AAAI 2027. 
 
