@@ -28,7 +28,7 @@ redirect_from:
 
 &emsp;&emsp;<span style="color: rgb(255, 0, 0);"><strong>Full-time research scientists, engineers, postdoctoral researchers, and research interns are welcome to apply year-round</strong>. If you are passionate about AI and eager to engage in cutting-edge research, please feel free to contact me by email  (mafei@gml.ac.cn).</span>
 
-&emsp;&emsp;马飞，人工智能与数字经济广东省实验室（深圳）（简称：光明实验室）研究员，并担任媒体智能团队负责人（学术带头人：[</strong>田奇</strong>](https://www.qitian1987.com/index.html)）。团队专注于<strong>多模态内容理解与生成</strong>，研究方向涵盖多模态大模型、智能体、视频生成、世界模型以及情感计算。目前，团队汇聚了博士后、工程师、博士生和硕士生共计30余人。
+&emsp;&emsp;马飞，人工智能与数字经济广东省实验室（深圳）（简称：光明实验室）研究员，并担任媒体智能团队负责人（学术带头人：[<strong>田奇</strong>](https://www.qitian1987.com/index.html)）。团队专注于<strong>多模态内容理解与生成</strong>，研究方向涵盖多模态大模型、智能体、视频生成、世界模型以及情感计算。目前，团队汇聚了博士后、工程师、博士生和硕士生共计30余人。
 
 &emsp;&emsp;他于2022年获得清华大学信息与通信工程博士学位，并于2017年获得电子科技大学通信工程学士学位。他已在TPAMI、TIP、TMM、TMC、TMLR、PR等顶级期刊，以及ICML、NeurIPS、ICLR、CVPR、ACL、AAAI、ACM MM等CCF-A类会议上发表论文50余篇，主持项目10余项，并申请或授权中国发明专利40余项。加入光明实验室之前，他曾任职于华为。这份贯通学界与业界的双重积淀，驱动他致力于打通从科研突破到真实场景落地之间的"最后一公里"。
 
@@ -75,7 +75,11 @@ redirect_from:
 
 - [2026/12] Six papers are accepted by ICLR.
 
+- [2026/12] One papers are accepted by Computer Graphics Forum (CGF).
+
 - [2026/12] Invited to moderate the roundtable discussion [<strong>"多模态大模型时代，AI如何真正读懂人类情感？"</strong>](https://mp.weixin.qq.com/s/Irlv4UFxNKEEayxSCfZR9A) hosted by AI科技评论 (AI Tech Review).
+
+
 
 - [2026/12] Two papers are accepted by AAAI.
 
@@ -136,6 +140,8 @@ redirect_from:
 * For more paper information, please refer to the [Google Scholar page](https://scholar.google.com/citations?hl=zh-CN&user=RJOEAMYAAAAJ&view_op=list_works&sortby=pubdate).
 
 ### **<span style="font-size: 1.2em; color: rgb(46, 134, 193);">Journal Papers</span>**
+
+- [26] H Li, Y Nie, <strong>F Ma</strong>, F Yu. <strong>Compact 3D Gaussian Splatting via Adaptive Post-Training Gaussian Merging</strong>. Computer Graphics Forum, 2026. 
 
 - [25] Y Shan, J Zhang, H Wang，J Ke, <strong>F Ma</strong>, S Zhao. <strong>ATCSA-Net: A Confusion-Guided Hierarchical Framework for Fine-Grained DAS Vibration Recognition</strong>. CAAI Transactions on Intelligence Technology, 2026. 
 
@@ -302,11 +308,11 @@ redirect_from:
 
 # Open-Source Projects
 
-<!-- - [4] [<strong>Blabber</strong>](https://github.com/GML-MMGroup/Blabber) (One Prompt Becomes a Full Podcast Show): An Agentic Video Platform Automating Dialogue, Dual-host Voices, Lip Sync, and Editing, From Idea to Final Cut. [![GitHub stars](https://img.shields.io/github/stars/GML-MMGroup/Blabber?style=flat&label=stars&logo=github)](https://github.com/GML-MMGroup/Blabber)
+- [5] [<strong>Everything-Agent</strong>](https://github.com/GML-MMGroup/Everything-Agent) (Everything for the AI Era): An Agent-Powered Platform for Managing and Using Local Data, Unifying Search, Knowledge Base and Creation in One Place. [![GitHub stars](https://img.shields.io/github/stars/GML-MMGroup/Everything-Agent?style=flat&label=stars&logo=github)](https://github.com/GML-MMGroup/Everything-Agent)
 
-- [3] [<strong>ClipTalk</strong>](https://github.com/GML-MMGroup/ClipTalk) (One Sentence Becomes a Finished Cut): An Agentic AI Editor that Turns Natural-language Instructions Into Complete Video Edits, From Raw Footage to Final Clips. [![GitHub stars](https://img.shields.io/github/stars/GML-MMGroup/ClipTalk?style=flat&label=stars&logo=github)](https://github.com/GML-MMGroup/ClipTalk) -->
+- [4] [<strong>Blabber</strong>](https://github.com/GML-MMGroup/Blabber) (One Prompt Becomes a Full Podcast Show): An Agentic Video Platform Automating Dialogue, Dual-host Voices, Lip Sync, and Editing, From Idea to Final Cut. [![GitHub stars](https://img.shields.io/github/stars/GML-MMGroup/Blabber?style=flat&label=stars&logo=github)](https://github.com/GML-MMGroup/Blabber)
 
-- [3] [<strong>Everything-Agent</strong>](https://github.com/GML-MMGroup/Everything-Agent) (Everything for the AI Era): An Agent-Powered Platform for Managing and Using Local Data, Unifying Search, Knowledge Base and Creation in One Place. [![GitHub stars](https://img.shields.io/github/stars/GML-MMGroup/Everything-Agent?style=flat&label=stars&logo=github)](https://github.com/GML-MMGroup/Everything-Agent)
+- [3] [<strong>ClipTalk</strong>](https://github.com/GML-MMGroup/ClipTalk) (One Sentence Becomes a Finished Cut): An Agentic AI Editor that Turns Natural-language Instructions Into Complete Video Edits, From Raw Footage to Final Clips. [![GitHub stars](https://img.shields.io/github/stars/GML-MMGroup/ClipTalk?style=flat&label=stars&logo=github)](https://github.com/GML-MMGroup/ClipTalk)
 
 - [2] [<strong>AdCraft</strong>](https://github.com/GML-MMGroup/AdCraft) (One Sentence Becomes an AD Film): An Agentic Video Platform Automating the Entire Ad Production Workflow, From Idea to Final Cut. [![GitHub stars](https://img.shields.io/github/stars/GML-MMGroup/AdCraft?style=flat&label=stars&logo=github)](https://github.com/GML-MMGroup/AdCraft)
 
@@ -333,12 +339,14 @@ redirect_from:
 <span class='anchor' id='-hy'></span>
 
 # Honors & Awards
-
+- [2026/12] 光明实验室优秀团队
+- [2026/12] 第十六届粤港澳图象图形学术会议优秀论文二等奖（Top 15%）
+- [2026/11] 中国国际高新技术成果交易会优秀科研成果创新奖
 - [2026/07] 1st Place in the Egocentric Language-Vision Interactive Network Knowledge Challenge (EgoLink) @ ACM MM 2026
 - [2026/07] 1st Place in the Challenge of Multimodal Personality-Aware Depression Detection via Audio-Visual Interview and Gait Analysis (MPDD-AVG) @ ACM MM 2026
 - [2026/07] 2nd Place in the Challenge of Fine-Grained Emotion Understanding and Generation in Artistic Images (AffectiveArt) @ ACM MM 2026
-- [2026/02] 光明实验室优秀团队
-- [2026/02] 光明实验室优秀个人
+- [2025/12] 光明实验室优秀团队
+- [2025/12] 光明实验室优秀个人
 - [2025/11] 中国国际高新技术成果交易会优秀科研成果创新奖
 - [2024/12] 中国创新创业大赛创新挑战赛（宁波）解决方案优胜奖（赛道第一名）
 - [2024/12] 深圳广告创意制作大赛AI创意生成类优秀奖
@@ -365,7 +373,7 @@ redirect_from:
 <span class='anchor' id='-ryjx'></span>
 
 # Invited Talks
-
+- [2026/12/19] "以人为中心的主动交互智能" —— GAIR 全球人工智能与机器人大会，深圳
 - [2026/11/19] "AIGC视频创作实践" —— 中国图像图形学会情感计算与理解专业委员会科普讲座，深圳
 - [2026/10/31] "以人为中心的世界模型：多模态理解、生成与交互" —— 第四届情感智能大会，镇江
 - [2026/10/13] "湾测工业安全垂直大模型" —— 第二十六届中国国际工业博览会，上海
@@ -391,11 +399,11 @@ redirect_from:
 
 &emsp;&emsp;ACM MM 2026 Grand Challenge（[MER 2026](https://zeroqiaoba.github.io/MER-Challenge/)）
 
-&emsp;&emsp;ACM MM 2026 Oral Session (Embodied and Immersive Multimedia III)
+&emsp;&emsp;ACM MM 2026 Oral Session Chair (Embodied and Immersive Multimedia III)
 
-&emsp;&emsp;ACM MM 2026 Oral Session (Multimedia Language III)
+&emsp;&emsp;ACM MM 2026 Oral Session Chiar (Multimedia Language III)
 
-&emsp;&emsp;VALSE 2026 特色角（不止Paper，"攒局"指南）
+&emsp;&emsp;VALSE 2026 特色角主理人（不止Paper，"攒局"指南）
 
 
 - **Guest Editor:**
@@ -403,6 +411,11 @@ redirect_from:
 &emsp;&emsp;Special Issue "[Affective Computing Meets Embodied Intelligence: Emotion Perception, Reasoning, and Interaction in Embodied Agents](https://www.frontiersin.org/research-topics/84338/)" on Frontiers in Robotics and AI (IF=3.7)
 
 &emsp;&emsp;Special Issue "[Interdisciplinary Applications of Embodied Intelligence](https://onlinelibrary.wiley.com/page/journal/25778196/call-for-papers/si-2026-001221)" on Engineering Reports (IF=2.9)
+
+
+- **Area Chair:**
+
+&emsp;&emsp;ACM International Conference on Multimedia（ACM MM） (2027)
 
 
 - **Journal Reviewer:**
@@ -452,9 +465,9 @@ redirect_from:
 
 - **Conference Reviewer:**
 
-&emsp;&emsp;Conference on Neural Information Processing Systems（NeurIPS） (2025, 2023, 2022)
-
 &emsp;&emsp;International Conference on Learning Representations（ICLR）（2027，2026，2025，2024，2022）
+
+&emsp;&emsp;Conference on Neural Information Processing Systems（NeurIPS） (2025, 2023, 2022)
 
 &emsp;&emsp;International Conference on Machine Learning（ICML） (2022)
 
@@ -466,9 +479,7 @@ redirect_from:
 
 &emsp;&emsp;AAAI Conference on Artificial Intelligence（AAAI） (2027, 2026)
 
-&emsp;&emsp;ACM International Conference on Multimedia（ACM MM） (2025，2024)
-
-&emsp;&emsp;IEEE International Conference on Robotics and Automation (ICRA) (2026)
+&emsp;&emsp;ACM International Conference on Multimedia（ACM MM） (2026, 2025，2024)
 
 &emsp;&emsp;IEEE International Conference on Multimedia and Expo（ICME） (2023，2022，2021)
 
