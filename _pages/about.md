@@ -34,7 +34,7 @@ redirect_from:
 
 &emsp;&emsp;<span style="color: rgb(255, 0, 0);"><strong>长期欢迎项目合作与创业孵化</strong>。 如果您正在探索多模态大模型、世界模型或AIGC的创新应用，希望寻求科研合作伙伴共同创造真实价值，欢迎随时邮件（mafei@gml.ac.cn）与我联系。</span>
 
-&emsp;&emsp;<span style="color: rgb(255, 0, 0);"><strong>长期招募博士后、工程师、博士后和研究型实习生</strong>。 如果您对人工智能充满热情，并渴望投身前沿研究，欢迎随时邮件（mafei@gml.ac.cn）与我联系。</span>
+&emsp;&emsp;<span style="color: rgb(255, 0, 0);"><strong>长期招募博士后、工程师和研究型实习生</strong>。 如果您对人工智能充满热情，并渴望投身前沿研究，欢迎随时邮件（mafei@gml.ac.cn）与我联系。</span>
 
 <!-- Fei Ma is a Researcher, Principal Investigator, and Master's Supervisor at Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ), also known as Guangming Laboratory, where he leads the Media Intelligence team. He received his Ph.D. degree in Information and Communication Engineering from Tsinghua University and his B.S. degree in Communication Engineering from the University of Electronic Science and Technology of China (UESTC). His research lies at the intersection of <strong>generative artificial intelligence</strong> and <strong>affective computing</strong>. He has published over 40 papers in top journals such as TPAMI (IF: 18.6), Information Fusion (IF: 15.5), TAFFC (IF: 9.8), TMC (IF: 9.2), TIE (IF: 7.2), and CCF Tier-A conferences (NeurIPS, ICLR, ACL, AAAI, IJCAI, ACM MM). He has filed or been granted over 40 Chinese invention patents. He received the Outstanding Scientific Research Achievement Innovation Award at the China Hi-Tech Fair, and his self-developed AIGC short film "Chang'e Flying to the Moon" was featured on CCTV Video, CCTV.com, and CNR.com, gaining widespread attention. -->
 
@@ -73,7 +73,7 @@ redirect_from:
 
 # Recent News
 
-- [2026/12] Invited to moderate the panel session [<strong>"Astra之后，空间智能的独特性押在哪？"</strong>](https://mp.weixin.qq.com/s/IJycBUOhlxBJJYzFJmFKXw) hosted by 雷锋网 (Leiphone).
+- [2026/12] Invited to moderate the panel session [<strong>"Astra之后，空间智能的独特性押在哪？"</strong>](https://mp.weixin.qq.com/s/w4U7AJH5j5FOtgCxCrbW4g) hosted by 雷锋网 (Leiphone).
 
 - [2026/12] Six papers are accepted by ICLR.
 
@@ -212,7 +212,7 @@ redirect_from:
 
 - [39] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
 
-- [39] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
+- [39] <strong>F Ma</strong>, Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
 
 - [38] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. AAAI 2027. 
 
@@ -393,16 +393,16 @@ redirect_from:
 
 &emsp;&emsp;VALSE 2026 特色角主理人（不止Paper，"攒局"指南）
 
-- **Area Chair:**
-
-&emsp;&emsp;ACM International Conference on Multimedia（ACM MM） (2027)
-
 
 - **Guest Editor:**
 
 &emsp;&emsp;Special Issue "[Affective Computing Meets Embodied Intelligence: Emotion Perception, Reasoning, and Interaction in Embodied Agents](https://www.frontiersin.org/research-topics/84338/)" on Frontiers in Robotics and AI (IF=3.7)
 
 &emsp;&emsp;Special Issue "[Interdisciplinary Applications of Embodied Intelligence](https://onlinelibrary.wiley.com/page/journal/25778196/call-for-papers/si-2026-001221)" on Engineering Reports (IF=2.9)
+
+- **Area Chair:**
+
+&emsp;&emsp;ACM International Conference on Multimedia（ACM MM） (2027)
 
 
 - **Session Chair:**
