@@ -208,11 +208,11 @@ redirect_from:
 
 - [42] Z Cheng, S Chen, B Yang, Y Guan, J Chen, H Xu, Z Lian, X Peng, <strong>F Ma</strong>, L Cui. <strong>OmniOPSD: Rationale-Privileged On-Policy Self-Distillation for Affective Computing</strong>. ICLR 2027. 
 
-- [41] <strong>F Ma</strong>, N An, L Ma, Y Ju, W Wang. <strong>BiCo: Bilevel Collaborative Learning for Low-Light Vision</strong>. ICLR 2027. 
+- [41] H Liu, J Liu, Y Ding, L Peng, X Jiang, <strong>F Ma</strong>, X Xu, Y Bin. <strong>GeoState: Learning View-Decoupled Geometry States for 3D World Modeling</strong>. ICLR 2027. 
 
-- [40] H Liu, J Liu, Y Ding, L Peng, X Jiang, <strong>F Ma</strong>, X Xu, Y Bin. <strong>GeoState: Learning View-Decoupled Geometry States for 3D World Modeling</strong>. ICLR 2027. 
+- [40] X Liu, H Zheng, P Mai, X Qiao, T Shan, <strong>F Ma</strong>, L Liu, W Ren. <strong>EviCon: How Evidence Quality Shapes Beneficial and Harmful Conformity in LLM-Based Multi-Agent Systems</strong>. ICLR 2027. 
 
-- [39] X Liu, H Zheng, P Mai, X Qiao, T Shan, <strong>F Ma</strong>, L Liu, W Ren. <strong>EviCon: How Evidence Quality Shapes Beneficial and Harmful Conformity in LLM-Based Multi-Agent Systems</strong>. ICLR 2027. 
+- [39] <strong>F Ma</strong>, N An, L Ma, Y Ju, W Wang. <strong>BiCo: Bilevel Collaborative Learning for Low-Light Vision</strong>. ICLR 2027. 
 
 - [38] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. AAAI 2027. 
 
