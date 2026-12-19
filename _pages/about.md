@@ -20,13 +20,13 @@ redirect_from:
 
 # Home
 
-&emsp;&emsp;Fei Ma is a Research Scientist at Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ)（人工智能与数字经济广东省实验室（深圳））, also known as the Guangming Laboratory（光明实验室）, where he leads the Multimedia (MM) Group under the general guidance of Prof. [<strong>Qi Tian</strong>](https://www.qitian1987.com/index.html). His team focuses on <strong>multimodal content understanding and generation</strong>, with research spanning multimodal large language models, agents, video generation, world models, and affective computing. Currently, the group brings together over 30 members, including engineers, PhD students, and master's students.
+&emsp;&emsp;Fei Ma is a Research Scientist at Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ)（人工智能与数字经济广东省实验室（深圳））, also known as the Guangming Laboratory（光明实验室）, where he leads the Multimedia (MM) Group under the general guidance of Prof. [<strong>Qi Tian</strong>](https://www.qitian1987.com/index.html). His team focuses on <strong>multimodal content understanding and generation</strong>, with research spanning multimodal large language models, agents, video generation, world models, and affective computing. Currently, the group brings together over 30 members, including postdoctoral researchers, engineers, PhD students, and master's students.
 
 &emsp;&emsp;He received his Ph.D. in Information and Communication Engineering from Tsinghua University in 2022, and his B.Eng. in Communication Engineering from University of Electronic Science and Technology of China (UESTC) in 2017. He has published more than 50 papers in top-tier journals such as TPAMI, TIP, TMM, TMC, TMLR, and PR, as well as at CCF-A conferences including ICML, NeurIPS, ICLR, CVPR, ACL, AAAI, and ACM MM. He has led more than 10 R&D projects and filed or been granted over 40 Chinese invention patents. Prior to joining Guangming Laboratory, he worked at Huawei. This combined academic and industrial background drives his commitment to bridging the "last mile" between research breakthroughs and real-world deployment.
 
 &emsp;&emsp;<span style="color: rgb(255, 0, 0);"><strong>Project collaborations and startup incubation opportunities are always welcome</strong>. If you are working on innovative applications of multimodal AI, Agents, world models, or AIGC, and are looking for a research partner to co-create real-world impact, please feel free to reach out by email (mafei@gml.ac.cn). </span>
 
-&emsp;&emsp;<span style="color: rgb(255, 0, 0);"><strong>Full-time research scientists, engineers, postdoctoral researchers, and research interns are welcome to apply year-round</strong>. If you are passionate about AI and eager to engage in cutting-edge research, please feel free to contact me by email  (mafei@gml.ac.cn).</span>
+&emsp;&emsp;<span style="color: rgb(255, 0, 0);"><strong>Full-time postdoctoral researchers, engineers, and research interns are welcome to apply year-round</strong>. If you are passionate about AI and eager to engage in cutting-edge research, please feel free to contact me by email  (mafei@gml.ac.cn).</span>
 
 &emsp;&emsp;马飞，人工智能与数字经济广东省实验室（深圳）（简称：光明实验室）研究员，并担任媒体智能团队负责人（学术带头人：[<strong>田奇</strong>](https://www.qitian1987.com/index.html)）。团队专注于<strong>多模态内容理解与生成</strong>，研究方向涵盖多模态大模型、智能体、视频生成、世界模型以及情感计算。目前，团队汇聚了博士后、工程师、博士生和硕士生共计30余人。
 
@@ -77,11 +77,13 @@ redirect_from:
 
 - [2026/12] One paper is accepted by Computer Graphics Forum (CGF).
 
+- [2026/12] [<strong>Reflect-R1</strong>](https://link.springer.com/content/pdf/10.1007/978-3-032-37464-6_25.pdf) project wins 第十六届粤港澳图象图形学术会议优秀论文二等奖（Top 20%）.
+
 - [2026/12] Invited to moderate the roundtable discussion [<strong>"多模态大模型时代，AI如何真正读懂人类情感？"</strong>](https://mp.weixin.qq.com/s/Irlv4UFxNKEEayxSCfZR9A) hosted by AI科技评论 (AI Tech Review).
 
-- [2026/11] Our [<strong>AdCraft</strong>](https://github.com/GML-MMGroup/AdCraft) project wins 中国国际高新技术成果交易会优秀科研成果创新奖 (the Outstanding Scientific Research Achievement Innovation Award at the 27th China Hi-Tech Fair).
+- [2026/11] Two papers are accepted by AAAI.
 
-- [2026/12] Two papers are accepted by AAAI.
+- [2026/11] Our [<strong>AdCraft</strong>](https://github.com/GML-MMGroup/AdCraft) project wins 中国国际高新技术成果交易会优秀科研成果创新奖 (the Outstanding Scientific Research Achievement Innovation Award at the 27th China Hi-Tech Fair).
 
 - [2026/11] One paper is accepted by MIR.
 
@@ -311,7 +313,7 @@ redirect_from:
 
 # Honors & Awards
 - [2026/12] 光明实验室优秀团队
-- [2026/12] 第十六届粤港澳图象图形学术会议优秀论文二等奖（Top 15%）
+- [2026/12] 第十六届粤港澳图象图形学术会议优秀论文二等奖（Top 20%）
 - [2026/11] 中国国际高新技术成果交易会优秀科研成果创新奖
 - [2026/07] 1st Place in the Egocentric Language-Vision Interactive Network Knowledge Challenge (EgoLink) @ ACM MM 2026
 - [2026/07] 1st Place in the Challenge of Multimodal Personality-Aware Depression Detection via Audio-Visual Interview and Gait Analysis (MPDD-AVG) @ ACM MM 2026
@@ -361,7 +363,6 @@ redirect_from:
 
 # Services
 
-
 - **Organizer:**
 
 &emsp;&emsp;ICME 2027 Special Session Organizer （[Human‐Centered Multimedia and Knowledge‐Guided Learning for Perception, Intent Reasoning, and Interaction]）
@@ -372,9 +373,11 @@ redirect_from:
 
 &emsp;&emsp;ACM MM 2026 Grand Challenge Organizer（[MER 2026](https://zeroqiaoba.github.io/MER-Challenge/)）
 
-
-
 &emsp;&emsp;VALSE 2026 特色角主理人（不止Paper，"攒局"指南）
+
+- **Area Chair:**
+
+&emsp;&emsp;ACM International Conference on Multimedia（ACM MM） (2027)
 
 
 - **Guest Editor:**
@@ -382,11 +385,6 @@ redirect_from:
 &emsp;&emsp;Special Issue "[Affective Computing Meets Embodied Intelligence: Emotion Perception, Reasoning, and Interaction in Embodied Agents](https://www.frontiersin.org/research-topics/84338/)" on Frontiers in Robotics and AI (IF=3.7)
 
 &emsp;&emsp;Special Issue "[Interdisciplinary Applications of Embodied Intelligence](https://onlinelibrary.wiley.com/page/journal/25778196/call-for-papers/si-2026-001221)" on Engineering Reports (IF=2.9)
-
-
-- **Area Chair:**
-
-&emsp;&emsp;ACM International Conference on Multimedia（ACM MM） (2027)
 
 
 - **Session Chair:**
@@ -467,26 +465,6 @@ redirect_from:
 &emsp;&emsp;IEEE Conference series on Automatic Face and Gesture Recognition（FG） (2027)
 
 &emsp;&emsp;International Conference on Image Processing（ICIP） (2021)
-
-<!-- &emsp;&emsp;ICML 2022
-
-&emsp;&emsp;ICLR（2025-2022）
-
-&emsp;&emsp;CVPR (2026-2025)
-
-&emsp;&emsp;AAAI 2026
-
-&emsp;&emsp;ACM MM (2025-2023)
-
-&emsp;&emsp;ICME (2023-2019)
-
-&emsp;&emsp;ICASSP 2023
-
-&emsp;&emsp;WACV 2026
-
-&emsp;&emsp;ICIP 2021
-
-&emsp;&emsp;ICONIP 2019 -->
 
 
 
