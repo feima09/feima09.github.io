@@ -83,7 +83,7 @@ redirect_from:
 
 - [2026/12] Invited to moderate the roundtable discussion [<strong>"多模态大模型时代，AI如何真正读懂人类情感？"</strong>](https://mp.weixin.qq.com/s/Irlv4UFxNKEEayxSCfZR9A) hosted by AI科技评论 (AI Tech Review).
 
-- [2026/12] Invited to serve as the Local Chair of [AIGC 2026](https://www.icaigc.org/index.html).
+- [2026/12] Invited to serve as the Local Chair of [<strong>AIGC 2026</strong>](https://www.icaigc.org/index.html).
 
 - [2026/11] Two papers are accepted by AAAI.
 
@@ -201,6 +201,18 @@ redirect_from:
 
 
 ### **<span style="font-size: 1.2em; color: #2E86C1;">Conference Papers</span>** 
+
+- [43] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
+
+- [42] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
+
+- [41] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
+
+- [40] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
+
+- [39] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
+
+- [39] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. ICLR 2027. 
 
 - [38] Z Chen, J Tian, <strong>F Ma</strong>. <strong>GenAOR: Generative Absolute Ordered Regression with Parameter Conditioned Schrödinger Bridge</strong>. AAAI 2027. 
 
@@ -369,7 +381,9 @@ redirect_from:
 
 - **Organizer:**
 
-&emsp;&emsp;ICME 2027 Special Session Organizer（Human‐Centered Multimedia and Knowledge‐Guided Learning for Perception, Intent Reasoning, and Interaction）
+&emsp;&emsp;[ICME 2027](https://2027.ieeeicme.org/) Special Session Organizer（Human‐Centered Multimedia and Knowledge‐Guided Learning for Perception, Intent Reasoning, and Interaction）
+
+&emsp;&emsp;[AIGC 2026](https://www.icaigc.org/index.html) Local Chair
 
 &emsp;&emsp;ACM MM 2026 Workshop Organizer （[NeuroMM 2026](https://2026.neuromm.org/)）
 
