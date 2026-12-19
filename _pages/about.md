@@ -75,11 +75,11 @@ redirect_from:
 
 - [2026/12] Six papers are accepted by ICLR.
 
-- [2026/12] One papers are accepted by Computer Graphics Forum (CGF).
+- [2026/12] One paper is accepted by Computer Graphics Forum (CGF).
 
 - [2026/12] Invited to moderate the roundtable discussion [<strong>"多模态大模型时代，AI如何真正读懂人类情感？"</strong>](https://mp.weixin.qq.com/s/Irlv4UFxNKEEayxSCfZR9A) hosted by AI科技评论 (AI Tech Review).
 
-
+- [2026/11] Our [<strong>AdCraft</strong>](https://github.com/GML-MMGroup/AdCraft) project wins 中国国际高新技术成果交易会优秀科研成果创新奖 (the Outstanding Scientific Research Achievement Innovation Award at the 27th China Hi-Tech Fair).
 
 - [2026/12] Two papers are accepted by AAAI.
 
@@ -113,7 +113,7 @@ redirect_from:
 
 - [2026/01] Three papers are accepted by ICLR.
 
-- [2025/11] Our [<strong>GMTalker</strong>](https://github.com/GML-MMGroup/GMTalker) project wins the Outstanding Scientific Research Achievement Innovation Award at the 27th China Hi-Tech Fair.
+- [2025/11] Our [<strong>GMTalker</strong>](https://github.com/GML-MMGroup/GMTalker) project wins 中国国际高新技术成果交易会优秀科研成果创新奖 (the Outstanding Scientific Research Achievement Innovation Award at the 27th China Hi-Tech Fair).
 
 - [2025/11] Two papers are accepted by AAAI.
 
@@ -272,36 +272,7 @@ redirect_from:
 
 - [1] X Luo, X Zhang, Y Xie, X Tong, W Yu, H Chang, <strong>F Ma</strong>, F Yu. <strong>CodeSwap: Symmetrically Face Swapping Based on Prior Codebook</strong>. ACM MM 2024.
 
-<!-- ### **<span style="font-size: 1.2em; color: #2E86C1;">Selected Chinese Patents</span>** 
-1) <strong>马飞</strong>*，徐洪波，谢长岭，卓一瑶，罗奕明，李阳，纪奕泓。一种基于多模态大模型的跌倒检测方法、系统、终端及存储介质。202510512556.7
 
-2) <strong>马飞</strong>*，卓一瑶，施斯，董淳光。一种个性化数字人预问诊平台。202411030663.8 
-
-3) <strong>马飞</strong>*，卓一瑶，侯皓文，尹东富，李海鹏。一种智能陪护方法、智能陪护系统及计算机存储介质。202411159025.6
-
-4) <strong>马飞</strong>*，徐洪波，卓一瑶，董淳光，施斯。一种基于多智能体的微短剧自动化生成方法、系统及终端。202411315872.7
-
-5) <strong>马飞</strong>*，彭亮，李明磊，怀宝兴。数字人视频的生成方法、装置、设备及存储介质。202310429308.7
-
-6) <strong>马飞</strong>*，彭亮，李明磊，怀宝兴。数字人多媒体资源的生成方法、装置、设备及存储介质。202310389438.2
-
-7) <strong>马飞</strong>*，李明磊，刘辉，杨昌鹏。一种评估方法、装置及设备。202310934271.3
-
-8) <strong>马飞</strong>*，陈志毅，李明磊，怀宝兴。一种虚拟形象的管理方法及相关系统。202310486823.9
-
-9) <strong>马飞</strong>*，李明磊，怀宝兴，戴宗宏。一种数字人绑定评估方法。202311218488.0
-
-10) 李国健，<strong>马飞</strong>*，徐洪波，卓一瑶，谢长岭，朱海俊，赵豫鄂，胡赫。一种基于大模型的水利智慧语音交互方法、系统、终端及存储介质。202510512558.6
-
-11) 张鑫，<strong>马飞</strong>*，卓一瑶，花霖。一种基于扩散模型生成语义掩码的多模态人脸编辑方法。202411056500.7 
-
-12) 谢奕凡，<strong>马飞</strong>*，卓一瑶，田甄。一种基于神经辐射场的语音驱动数字人视频生成方法。202411071122.X 
-
-13) 罗向阳，<strong>马飞</strong>*，徐洪波，卓一瑶，刘洲，董君心。一种具有一致性故事插画生成的框架。202411242121.7
-
-14) 董君心，<strong>马飞</strong>*，贺颖，董淳光，施斯，侯皓文。网站网页主题风格切换方法、装置、计算机设备及存储介质。202411989061.5 
-
-15) 彭亮，<strong>马飞</strong>*，李明磊，怀宝兴。一种虚拟对象的动作图像数据生成方法、装置及相关设备。202310489294.8 -->
 
 
 <span class='anchor' id='-osp'></span>
@@ -373,7 +344,7 @@ redirect_from:
 <span class='anchor' id='-ryjx'></span>
 
 # Invited Talks
-- [2026/12/19] "以人为中心的主动交互智能" —— GAIR 全球人工智能与机器人大会，深圳
+- [2026/12/19] "以人为中心的主动交互智能" —— GAIR全球人工智能与机器人大会，深圳
 - [2026/11/19] "AIGC视频创作实践" —— 中国图像图形学会情感计算与理解专业委员会科普讲座，深圳
 - [2026/10/31] "以人为中心的世界模型：多模态理解、生成与交互" —— 第四届情感智能大会，镇江
 - [2026/10/13] "湾测工业安全垂直大模型" —— 第二十六届中国国际工业博览会，上海
@@ -391,17 +362,13 @@ redirect_from:
 # Services
 
 
-- **Organizer/Chair:**
+- **Organizer:**
 
-&emsp;&emsp;ACM MM 2026 Workshop（[NeuroMM 2026](https://2026.neuromm.org/)）
+&emsp;&emsp;ACM MM 2026 Workshop Organizer （[NeuroMM 2026](https://2026.neuromm.org/)）
 
-&emsp;&emsp;ACM MM 2026 Grand Challenge（[NeuroMM 2026](https://2026.neuromm.org/)）
+&emsp;&emsp;ACM MM 2026 Grand Challenge Organizer（[NeuroMM 2026](https://2026.neuromm.org/)）
 
-&emsp;&emsp;ACM MM 2026 Grand Challenge（[MER 2026](https://zeroqiaoba.github.io/MER-Challenge/)）
-
-&emsp;&emsp;ACM MM 2026 Oral Session Chair (Embodied and Immersive Multimedia III)
-
-&emsp;&emsp;ACM MM 2026 Oral Session Chiar (Multimedia Language III)
+&emsp;&emsp;ACM MM 2026 Grand Challenge Organizer（[MER 2026](https://zeroqiaoba.github.io/MER-Challenge/)）
 
 &emsp;&emsp;VALSE 2026 特色角主理人（不止Paper，"攒局"指南）
 
@@ -416,6 +383,12 @@ redirect_from:
 - **Area Chair:**
 
 &emsp;&emsp;ACM International Conference on Multimedia（ACM MM） (2027)
+
+
+- **Session Chair:**
+&emsp;&emsp;ACM MM 2026 Oral Session Chair (Embodied and Immersive Multimedia III)
+
+&emsp;&emsp;ACM MM 2026 Oral Session Chiar (Multimedia Language III)
 
 
 - **Journal Reviewer:**
